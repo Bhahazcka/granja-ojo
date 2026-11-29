@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Android Control Center
+Comment=Panel ADB y scrcpy para dispositivos Android
+Exec=/home/jhuanca/Escritorio/android_control_center/run.sh
+Path=/home/jhuanca/Escritorio/android_control_center
+Icon=phone
+Terminal=false
+Categories=Development;Utility;
+StartupNotify=true

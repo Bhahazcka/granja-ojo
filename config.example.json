@@ -1,0 +1,19 @@
+{
+  "scrcpy_path": "C:\\\\scrcpy-win64-v4.1\\\\scrcpy.exe",
+  "adb_path": null,
+  "remote_default_dir": "/sdcard/Download",
+  "auto_refresh_seconds": 5,
+  "scrcpy": {
+    "max_size": 1280,
+    "bit_rate": "4M",
+    "always_on_top": false,
+    "stay_awake": true,
+    "turn_screen_off": false
+  },
+  "sales": {
+    "enabled": true,
+    "backend_url": "https://regissynkai.store",
+    "farm_api_key": "farm-dev-key",
+    "tiktok_usernames": {}
+  }
+}
